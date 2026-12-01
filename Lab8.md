@@ -604,3 +604,7 @@ Account{id=3, accountNumber='40817810099910004314', ownerName='Сидорова 
 15. **Как обрабатывать неизвестные поля?** Добавить над классом аннотацию `@JsonIgnoreProperties(ignoreUnknown = true)`.
 16. **Как реализовать конвертер CSV → JSON?** Прочитать CSV-файл (например, через `Files.readAllLines`), распарсить строки в список объектов, затем сохранить этот список через `ObjectMapper` в JSON.
 17. **Как добавить поддержку Java 8 Time API?** Зарегистрировать модуль: `mapper.registerModule(new JavaTimeModule());`.
+
+
+<img width="1280" height="767" alt="image" src="https://github.com/user-attachments/assets/16b040f3-7ed3-4412-9ff0-1f5c15c8c7ca" />
+
